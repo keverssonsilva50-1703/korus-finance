@@ -15,9 +15,9 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:env(safe-area-inset-top) 0 calc(76px + env(safe-area-inset-bottom));font-variant-numeric:tabular-nums}
 button,input,select{font:inherit;color:inherit}[hidden]{display:none!important}
-button{cursor:pointer;border:0;background:none}
+button{cursor:pointer;border:0;background:none}button,label,summary,a,.bd{-webkit-tap-highlight-color:transparent}
 header{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 16px 8px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
-h1{font:800 19px/1 system-ui,sans-serif;letter-spacing:-.03em;margin:0;flex:1 1 0;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+h1{font:800 24px/1 system-ui,sans-serif;letter-spacing:-.03em;margin:0;flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 h3{font-size:15px;margin:22px 16px 8px}
 .mn{margin-left:auto;display:flex;align-items:center;background:var(--c);border-radius:99px;border:1px solid var(--b)}
 .mn b{min-width:74px;text-align:center;font-weight:600}
@@ -36,7 +36,7 @@ h3{font-size:15px;margin:22px 16px 8px}
 .fab{position:fixed;right:18px;bottom:calc(86px + env(safe-area-inset-bottom));width:56px;height:56px;border-radius:18px;background:var(--p);color:var(--pt);font-size:30px;box-shadow:0 4px 14px #0004;z-index:6}
 nav{position:fixed;left:0;right:0;bottom:0;z-index:7;display:flex;background:var(--c);border-top:1px solid var(--b);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
 nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;color:var(--mut);padding:4px 0}
-nav i{font-style:normal;width:44px;height:28px;display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1;border-radius:14px;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;opacity:.75;transition:background .15s}nav .on{color:var(--p);font-weight:700}nav .on i{opacity:1;background:var(--b)}
+nav i{font-style:normal;width:44px;height:28px;display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1;border-radius:14px;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;opacity:.75}nav .on{color:var(--p);font-weight:700}nav .on i{opacity:1;background:var(--b)}
 .kg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 16px}
 .kp{background:var(--c);border:1px solid var(--b);border-radius:12px;padding:12px 14px}
 .kp small{color:var(--mut);display:block}.kp b{font-size:20px;letter-spacing:-.02em}
@@ -60,7 +60,7 @@ label input,label select{display:block;width:100%;margin-top:4px;padding:11px 12
 .cap{margin:0 16px 14px;background:#000;border-radius:16px;overflow:hidden}.cap img{display:block;width:100%;max-height:240px;object-fit:contain}
 .au{max-width:440px;margin:0 auto;padding:16px}.au .cap{margin:0 0 14px}.au h2{margin:4px 0 8px}.au p{color:var(--mut)}.am{margin:0 0 10px;padding:10px 12px;border-radius:10px;background:var(--c);border:1px solid var(--neg);color:var(--neg)!important}.am.ok{border-color:var(--pos);color:var(--pos)!important}
 .gg{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:12px;border-radius:12px;border:1px solid #dadce0;background:#fff;color:#1f1f1f;font-weight:600}.or{display:flex;align-items:center;gap:10px;color:var(--mut);margin:14px 0}.or:before,.or:after{content:"";flex:1;height:1px;background:var(--b)}
-.sw{width:46px;height:26px;border-radius:99px;background:var(--b);position:relative;flex:none}.sw:after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:left .15s}.sw[aria-checked=true]{background:var(--p)}.sw[aria-checked=true]:after{left:23px}
+.sw{width:46px;height:26px;border-radius:99px;background:var(--b);position:relative;flex:none}.sw:after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff}.sw[aria-checked=true]{background:var(--p)}.sw[aria-checked=true]:after{left:23px}
 .rw{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--b)}.rw span{color:var(--mut)}.rw b{text-align:right;overflow-wrap:anywhere}
 .lo{width:100%;padding:14px;border-radius:12px;background:var(--neg);color:var(--pt);font-weight:700}.lk{display:block;margin:10px auto 0;color:var(--p);text-decoration:underline;padding:6px}
 .sub{margin:-2px 16px 10px;color:var(--mut);font-size:13.5px}
@@ -71,14 +71,14 @@ label input,label select{display:block;width:100%;margin-top:4px;padding:11px 12
 #app{max-width:960px;margin:0 auto}
 .gd{display:grid;gap:12px;margin:12px 16px 0}@media(min-width:720px){.gd{grid-template-columns:1fr 1fr}}
 .bx{background:var(--c);border:1px solid var(--b);border-radius:16px;padding:14px}.bx h4{margin:0 0 2px;font-size:15px}.bx>small{display:block;color:var(--mut);margin-bottom:10px}
-.dc{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.dc svg{width:150px;height:150px;flex:none;margin:0 auto}.dc circle{fill:none;stroke-width:5;transition:opacity .15s}.dc text{text-anchor:middle;fill:var(--ink)}
+.dc{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.dc svg{width:150px;height:150px;flex:none;margin:0 auto}.dc circle{fill:none;stroke-width:5}.dc text{text-anchor:middle;fill:var(--ink)}
 .dl{display:flex;flex-wrap:wrap;gap:6px}.dl button{display:flex;align-items:center;gap:6px;padding:4px 10px;border-radius:99px;border:1px solid var(--b);font-size:12.5px}.dl .on{border-color:var(--p);font-weight:700}.dl i{width:9px;height:9px;border-radius:50%}
 .hb{display:grid;grid-template-columns:62px 1fr auto;align-items:center;gap:8px;margin:8px 0}.hb i{display:block;height:14px;border-radius:7px;min-width:3px}
 .pb{height:12px;border-radius:6px;background:var(--b);overflow:hidden;margin:8px 0 6px}.pb i{display:block;height:100%;border-radius:6px}
 .rd{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--b)}.rd:last-child{border:0}.rd b{display:block;font-weight:600}.rd small{color:var(--mut)}.rd.warn b{color:var(--wn)}.rd.neg b{color:var(--neg)}
 .wk{display:flex;align-items:flex-end;gap:6px;height:66px;margin:8px 0 2px}.wk div{flex:1;text-align:center;font-size:11px;color:var(--mut)}.wk i{display:block;border-radius:4px 4px 0 0;background:var(--b);margin-bottom:2px}.wk .mx i{background:var(--p)}
 .lg{margin:0 0 14px;text-align:center}.lg img{display:block;margin:0 auto;width:100%;max-height:240px;object-fit:contain;background:none;border:0;border-radius:0;box-shadow:none}
-.hl{display:block;flex:none;height:150px;width:auto;background:none;border:0;border-radius:0;box-shadow:none}
+.hl{display:block;flex:none;height:30px;width:auto;background:none;border:0;border-radius:0;box-shadow:none}
 details summary{cursor:pointer;color:var(--p);font-weight:600}
 .lbl{display:block;color:var(--mut);font-size:13px;margin-bottom:6px}.fl{margin-bottom:10px}.chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{padding:5px 11px;border-radius:99px;border:1px solid var(--b);background:var(--bg);font-size:13px}.chip.on{background:var(--p);color:var(--pt);border-color:var(--p);font-weight:600}
@@ -160,12 +160,17 @@ s=sum('gastos',ym,'Valor')+sum('fixas',ym,'Valor')+sum('parc',ym,'Valor da parce
 function go(k){V.k=k;V.day='';render();scrollTo(0,0)}
 function mv(n){const g=grp(V.k),c=V.mo[g]||TD.slice(0,7),d=new Date(+c.slice(0,4),+c.slice(5)-1+n,1);V.mo[g]=d.getFullYear()+'-'+pad(d.getMonth()+1);V.day='';V.dn=null;render()}
 function sd(p){V.day=V.day==p?'':p;render()}
+function swap(el,h){const t=document.createElement('template');t.innerHTML=h;el.replaceChildren(t.content)}
+function shell(){if($('#vw'))return;swap($('#app'),`<header><img class=hl src="${LOGOS[0]}" data-n=0 alt="Korus Finance" onerror="lgErr(this,0)"><h1></h1><button class="th bl" aria-label="Notificações" title="Notificações" onclick="nots()">🔔<i id=bn hidden></i></button><button class=th aria-label="Sair da conta" title="Sair" onclick="out()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg></button><div class=mn><button aria-label="Mês anterior" onclick="mv(-1)">‹</button><b></b><button aria-label="Próximo mês" onclick="mv(1)">›</button></div></header><main id=vw></main><nav>${NAV.map(([n,l,i])=>`<button data-g="${n}" onclick="go('${G[n][0]}')"><i aria-hidden=true>${i}</i>${l}</button>`).join('')}</nav>`)}
 function render(){const k=V.k,sc=S[k],g=grp(k),nm=k=='resumo'||(sc&&!sc.all);
- let h=`<header><img class=hl src="${LOGOS[0]}" data-n=0 alt="Korus Finance" onerror="lgErr(this,0)"><h1>${esc(sc?sc.t:({bkp:'Backup',config:'Configurações'})[k]||'Resumo')}</h1><div style="display:flex;gap:8px;margin-left:auto"><button class="th bl" aria-label="Notificações" title="Notificações" onclick="nots()">🔔<i id=bn${unread()?'':' hidden'}>${unread()}</i></button><button class=th aria-label="Sair da conta" title="Sair" onclick="out()">🔐</button></div>${nm?`<div class=mn><button aria-label="Mês anterior" onclick="mv(-1)">‹</button><b>${MN[+mo().slice(5)-1].slice(0,3)} ${mo().slice(0,4)}</b><button aria-label="Próximo mês" onclick="mv(1)">›</button></div>`:''}</header>`;
- h+=`<p class=sub>${SUB[g]||''}</p>`;if(G[g].length>1)h+=`<div class=ch>${G[g].map(x=>`<button class="${x==k?'on':''}" onclick="go('${x}')">${S[x]?esc(S[x].c||S[x].t):'Backup'}</button>`).join('')}</div>`;
+ let h=`<p class=sub>${SUB[g]||''}</p>`;if(G[g].length>1)h+=`<div class=ch>${G[g].map(x=>`<button class="${x==k?'on':''}" onclick="go('${x}')">${S[x]?esc(S[x].c||S[x].t):'Backup'}</button>`).join('')}</div>`;
  h+=k=='resumo'?resumo():k=='bkp'?bkp():k=='config'?cfg():listv(k);
- h+=`<nav>${NAV.map(([n,l,i])=>`<button class="${n==g?'on':''}" onclick="go('${G[n][0]}')"><i aria-hidden=true>${i}</i>${l}</button>`).join('')}</nav>`;
- $('#app').innerHTML=h}
+ shell();
+ $('header h1').textContent=sc?sc.t:({bkp:'Backup',config:'Configurações'})[k]||'Resumo';
+ $('.mn').hidden=!nm;if(nm)$('.mn b').textContent=MN[+mo().slice(5)-1].slice(0,3)+' '+mo().slice(0,4);
+ const n=unread(),bn=$('#bn');bn.textContent=n;bn.hidden=!n;
+ document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x.dataset.g==g));
+ swap($('#vw'),h)}
 const FP={cat:['Categoria','Grupo'],sub:['Subcategoria'],bank:['Instituição','Financeira','Cartão / Banco','Conta'],pay:['Forma de pagamento','Método de pagamento','Forma de recebimento']};
 function FL(k){return V.fl[k]=V.fl[k]||{}}
 function mo(){return V.mo[grp(V.k)]||TD.slice(0,7)}
@@ -184,7 +189,7 @@ ${sc.all?'':`<label>Mês/ano<input type=month value="${esc(f.m||'')}" onchange="
 ${has('cat')?sel('cat','Categoria',fvals(base,FP.cat),f.cat):''}${has('sub')?sel('sub','Subcategoria',fvals(base,FP.sub),f.sub):''}${has('bank')?sel('bank','Banco / Cartão',fvals(base,FP.bank),f.bank):''}${has('pay')?sel('pay','Forma de pagamento',fvals(base,FP.pay),f.pay):''}
 <label>Buscar<input type=search value="${esc(f.q||'')}" placeholder="Digite para buscar" oninput="fset('q',this.value)"></label>
 <button type=button onclick="fclr()">Limpar filtros</button></div></details>`}
-function fset(id,v,full){const f=FL(V.k);if(v===''||v===false)delete f[id];else f[id]=v;if(full)render();else $('#lst').innerHTML=lbody(V.k)}
+function fset(id,v,full){const f=FL(V.k);if(v===''||v===false)delete f[id];else f[id]=v;if(full)render();else swap($('#lst'),lbody(V.k))}
 function fclr(){V.fl[V.k]={};render()}
 function lbody(k){const sc=S[k];let rows=applyF(k,rowsFor(k));if(k=='cal'&&V.day)rows=rows.filter(r=>(r.Data||'').slice(8,10)==V.day);
  const kf=sc.d||sc.f[0][0];rows.sort(sc.srt||((a,b)=>String(a[kf]||'').localeCompare(b[kf]||'')));
